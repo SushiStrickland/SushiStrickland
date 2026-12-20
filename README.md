@@ -1,16 +1,35 @@
-## Hi there 👋
+# Morning, I'm SushiStrickland 🎯
 
-<!--
-**SushiStrickland/SushiStrickland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker · Diving into TypeScript
 
-Here are some ideas to get you started:
+**Things I build with:** Rust & WebAssembly, Swift, Java & Kotlin, SQL, Go & Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- performance
+- developer tooling
+- performance
+
+### Off-screen
+
+- Enjoys hot sauce and yoga
+- Happiest with a coffee and a blank page
+
+### Off the clock
+
+- ⚡ I think naming things is the hard part.
+
+### About me
+
+- 🌱 Learning Portuguese and Turkish
+- 🗣️ Speaks Latvian
+
+### Currently
+
+- 🧪 Exploring Linux
+- 📚 Learning Rust and Haskell
+- 🔨 Building a game prototype
+
+### Languages
+
+- Speaks Spanish
